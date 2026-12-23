@@ -1,0 +1,58 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172b4d;
+  background: #f3f6fb;
+}
+body { margin: 0; background: #f3f6fb; }
+.app-shell { min-height: 100vh; }
+.topbar { background: #082f49; color: white; padding: 14px 0; box-shadow: 0 3px 14px rgba(12, 35, 64, .12); }
+.brand { color: white; text-decoration: none; font-size: 1.22rem; font-weight: 800; letter-spacing: -.4px; display: flex; align-items: center; gap: 9px; }
+.brand:hover { color: white; }
+.brand > span:last-child { color: #8ec5ff; margin-left: -9px; }
+.brand-icon { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: #0284c7; }
+.topbar-label { color: #c7d7e9; font-size: .88rem; }
+.hero-section { position: relative; overflow: hidden; border-radius: 18px; padding: 30px 34px; color: white; background: linear-gradient(115deg, #0c4a6e, #0284c7); box-shadow: 0 12px 28px rgba(23, 75, 125, .16); }
+.hero-section h1 { font-size: clamp(1.7rem, 3vw, 2.35rem); font-weight: 800; letter-spacing: -.8px; margin: 6px 0; }
+.hero-section p { color: #d4e7f8; }
+.hero-icon { position: absolute; right: 7%; top: 50%; transform: translateY(-50%) rotate(-12deg); font-size: 6rem; color: rgba(255,255,255,.13); }
+.panel-card { background: white; border: 1px solid #e7edf5; border-radius: 16px; padding: 22px; box-shadow: 0 5px 22px rgba(29, 56, 89, .045); }
+.panel-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px; }
+.panel-heading h2 { font-size: 1.25rem; font-weight: 800; margin: 4px 0 0; color: #183554; }
+.eyebrow { font-size: .68rem; font-weight: 800; letter-spacing: 1.3px; color: #6c819a; }
+.heading-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: #eaf3fc; color: #0284c7; font-size: 1.25rem; }
+.form-label { font-size: .84rem; font-weight: 700; color: #344b66; }
+.form-control { min-height: 43px; border-color: #dce5ef; border-radius: 9px; font-size: .9rem; }
+.form-control:focus { border-color: #5c9bd5; box-shadow: 0 0 0 .2rem rgba(39, 120, 199, .12); }
+.btn { border-radius: 9px; font-weight: 650; }
+.btn-primary { background: #0284c7; border-color: #0284c7; }
+.btn-primary:hover { background: #0369a1; border-color: #0369a1; }
+.list-heading { margin-bottom: 16px; }
+.count-badge { display: inline-grid; place-items: center; vertical-align: 2px; min-width: 25px; height: 25px; padding: 0 7px; border-radius: 20px; background: #eaf3fc; color: #0284c7; font-size: .78rem; }
+.filter-area { background: #f7f9fc; padding: 13px; border-radius: 11px; margin-bottom: 16px; }
+.input-icon { position: relative; }
+.input-icon > i { position: absolute; left: 12px; top: 13px; color: #8293a8; }
+.input-icon input { padding-left: 34px; }
+.item-list { display: grid; gap: 12px; }
+.item-card { display: flex; gap: 14px; border: 1px solid #e8edf4; border-radius: 13px; padding: 16px; transition: border-color .2s, transform .2s; }
+.item-card:hover { border-color: #b7d2eb; transform: translateY(-1px); }
+.item-mark { flex: 0 0 43px; height: 43px; display: grid; place-items: center; border-radius: 12px; background: #edf5fc; color: #0284c7; font-size: 1.15rem; }
+.item-main { flex: 1; min-width: 0; }
+.item-main h3 { font-size: .98rem; font-weight: 800; margin: 1px 0 6px; color: #183554; }
+.meta-line { display: flex; align-items: center; gap: 9px; color: #657a92; font-size: .85rem; flex-wrap: wrap; }
+.meta-line i { color: #0284c7; }
+.badge-pill { white-space: nowrap; border-radius: 20px; padding: 5px 9px; background: #fff7e6; color: #9a6a0b; font-size: .78rem; font-weight: 750; }
+.badge-pill i { font-size: .68rem; }
+.item-bottom { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-top: 1px solid #eef1f5; margin-top: 13px; padding-top: 11px; }
+.item-metric { color: #0284c7; font-size: 1.05rem; }
+.action-button { font-size: .76rem; }
+.empty-state { text-align: center; padding: 48px 15px; color: #91a0b2; }
+.empty-state h3 { font-size: 1.05rem; font-weight: 750; color: #425a74; }
+.footer { color: #8797aa; font-size: .8rem; }
+@media (max-width: 575px) {
+  .hero-section { padding: 24px 22px; }
+  .hero-icon { right: 4%; font-size: 4rem; }
+  .panel-card { padding: 17px; }
+  .topbar-label { font-size: .75rem; }
+  .item-card { padding: 12px; gap: 10px; }
+  .item-bottom { align-items: flex-start; flex-direction: column; }
+}
